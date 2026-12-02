@@ -1,0 +1,344 @@
+%%% Local Variables: 
+%%% coding: utf-8
+%%% mode: latex
+%%% TeX-engine: xetex
+%%% End: 
+
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\usepackage[french]{datetime2}
+
+% bibliography
+\usepackage[sorting=none, maxnames=999]{biblatex}
+\addbibresource{conferences.bib}
+\addbibresource{journals.bib}
+\addbibresource{workshops.bib}
+\addbibresource{phd_thesis.bib}
+\addbibresource{master_thesis.bib}
+\addbibresource{preprints.bib}
+
+% Configure page margins with geometry
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+
+% Specify the location of the included fonts
+\fontdir[fonts/]
+
+% Color for highlights
+% Awesome Colors: awesome-emerald, awesome-skyblue, awesome-red, awesome-pink, awesome-orange
+%                 awesome-nephritis, awesome-concrete, awesome-darknight
+\colorlet{awesome}{awesome-emerald}
+% Uncomment if you would like to specify your own color
+% \definecolor{awesome}{HTML}{CA63A8}
+
+% Colors for text
+% Uncomment if you would like to specify your own color
+% \definecolor{darktext}{HTML}{414141}
+% \definecolor{text}{HTML}{333333}
+% \definecolor{graytext}{HTML}{5D5D5D}
+% \definecolor{lighttext}{HTML}{999999}
+
+% Set false if you don't want to highlight section with awesome color
+\setbool{acvSectionColorHighlight}{true}
+
+% If you would like to change the social information separator from a pipe (|) to something else
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+% Available options: circle|rectangle,edge/noedge,left/right
+\photo[circle,left]{./mycv/id.jpg}
+\name{Arthur}{Amalvy}
+\position{Chercheur postdoctoral en traitement du langage naturel}
+\address{Institute of Information Science, Academia Sinica, Taipei, Taiwan}
+\mobile{+33620730174}
+\email{arthuramalvy@as.edu.tw}
+% \homepage{www.posquit0.com}
+% \github{Aethor}
+% \gitlab{Aethor}
+% \linkedin{https://www.linkedin.com/in/arthur-amalvy-576030162/}
+% \stackoverflow{SO-id}{SO-name}
+% \twitter{@twit}
+% \skype{skype-id}
+% \reddit{reddit-id}
+% \medium{madium-id}
+\googlescholar{yHOkn78AAAAJ}{Arthur Amalvy}
+%% \firstname and \lastname will be used
+% \googlescholar{googlescholar-id}{}
+% \extrainfo{extra informations}
+
+%\quote{``Be the change that you want to see in the world."}
+
+\begin{document}
+
+% Print the header with above personal informations
+% Give optional argument to change alignment(C: center, L: left, R: right)
+\makecvheader
+
+% Print the footer with 3 arguments(<left>, <center>, <right>)
+% Leave any of these blank if they are not needed
+\makecvfooter
+  {\today}
+  {Arthur Amalvy~~~·~~~Curriculum Vitae}
+  {\thepage}
+
+
+\cvsection{Expérience Académique}
+
+\begin{cventries}
+
+  \cventry
+  {Institute of Information Science, Academia Sinica}
+  {Chercheur postdoctoral}
+  {Taipei, Taïwan}
+  {Mars 2025 - courant}
+  {
+    \begin{cvitems}
+      \item Sujet de recherche : grands modèles de langue et graphes de connaissances temporels
+    \end{cvitems}
+  }
+
+  \cventry
+  {Laboratoire Informatique d'Avignon}
+  {Doctorat en traitement automatique du langage naturel}
+  {Avignon, France}
+  {Septembre 2021 - Décembre 2024}
+  {
+    \begin{cvitems}
+      \item Titre de la thèse: \textit{Traitement du langage naturel appliqué à la représentation de textes narratifs par réseaux de personnages}
+      \item Thèmes de recherche : extraction d'information (reconnaissance des entités nommées, résolution d'alias), réseaux de personnages, graphes et leurs applications.
+      \item Publication de plusieurs articles dans des journaux et dans les meilleures conférences en traitement automatique du langage naturel (voir page 2).
+      \item Expérience en enseignement : 324h de cours en C++, algorithmique avancée, HTML/CSS, JavaFX, Android, Python, Innovation, Fondement de l'informatique...
+    \end{cvitems}
+  }
+
+  \cventry
+  {National Central University}
+  {Master en informatique et sciences de l'information}
+  {Zhongli, Taïwan}
+  {Septembre 2019 - Juillet 2020}
+  {
+    \begin{cvitems} 
+      \item Programme de double diplôme avec l'université de technologie de Belfort-Montbéliard.
+      \item Suivi de cours à l'université, concentrés sur l'apprentissage machine, l'apprentissage profond et le traitement automatique du langage naturel.
+      \item Recherche à l'Intelligent Information Research Laboratory (IISR), spécialisation en traitement automatique du langage naturel.
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+
+\cvsection{Expérience dans l'industrie}
+
+\begin{cventries}
+
+  \cventry
+  {Prokov Editions}
+  {Ingénieur R\&D en intelligence artificielle}
+  {Nancy, France}
+  {Octobre 2020 - Septembre 2021}
+  {
+    \begin{cvitems}
+      \item Spécialiste en IA pour une entreprise de développement de logiciels médicaux.
+    \end{cvitems}
+  }
+
+  \cventry
+  {Idemia}
+  {Stagiaire architecte en microservices cloud}
+  {Osny, France}
+  {Septembre 2018 - Février 2019}
+  {
+    \begin{cvitems}
+      \item Conception et création d'un système biométrique sur le cloud.
+      \item Familiarisation avec diverses technologie du cloud : AWS, Docker, Kubernetes, Flask, REST APIs, OpenAPI, Redis, RabbitMQ, Prometheus.
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+
+\cvsection{Éducation}
+
+\begin{cventries}
+
+  \cventry
+  {University de technologie de Belfort-Montbéliard (UTBM)}
+  {Diplôme d'ingénieur en informatique}
+  {Belfort, France}
+  {Septembre 2017 - Juillet 2020}
+  {
+    \begin{cvitems}
+      \item Spécialisation en image, interaction et réalité virtuelle.
+    \end{cvitems}
+  }
+
+  \cventry
+  {University de technologie de Belfort-Montbéliard (UTBM)}
+  {DEUTEC}
+  {Sévenans, France}
+  {Septembre 2015 - Juillet 2017}
+  {
+    \begin{cvitems}
+      \item Cours préparatoire intégré à l'UTBM.
+    \end{cvitems}
+  }
+
+  \cventry
+  {Lycée Jacques Prévert}
+  {Baccalauréat}
+  {Saint-Christol-Lès-Alès, France}
+  {2015}
+  {
+    \begin{cvitems}
+      \item Obtenu avec mention bien.
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+
+\cvsection{Compétences}
+
+\begin{cvskills}
+  \cvskill{Langages}
+  {Français (natif), anglais (courant, certification C2), chinois (basique/intermédiaire).}
+  
+  \cvskill{Langages de programmation}
+  {Principalement Python, C, Common Lisp.}
+
+  \cvskill{Intelligence artificielle}
+  {Traitement automatique du langage naturel, transformers, grands modèles de langue, graphes (de personnages, de connaissances), apprentissage profond, apprentissage machine}
+\end{cvskills}
+
+
+\cvsection{Évenements}
+
+\begin{cvhonors}
+  \cvhonor
+  {T-Brain AI-Cup}
+  {Classé 51ème à la T-Brain AI Cup 2019.}
+  {Taiwan}
+  {2019}
+  
+  \cvhonor
+  {Coupe de France de Robotique}
+  {6 participations à la Coupe de France de Robotique}
+  {La Roche sur Yon}
+  {2018, 2019, 2022--2025}
+
+  \cvhonor
+  {TALN 2022}
+  {Membre du comité d'organisation de TALN 2022}
+  {Avignon}
+  {2022}
+\end{cvhonors}
+
+
+% HACK: here to force a newpage
+% \newpage
+\cvsection{Articles de conférences}
+
+\begin{refsection}[conferences.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+
+\cvsection{Articles de journaux}
+
+\begin{refsection}[journals.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+
+\cvsection{Articles dans des workshops}
+
+\begin{refsection}[workshops.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+
+\cvsection{Thèses}
+
+\begin{refsection}[phd_thesis.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+\begin{refsection}[master_thesis.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+
+\cvsection{Preprints}
+
+\begin{refsection}[preprints.bib]
+  \nocite{*}
+  \printbibliography[heading=none]
+\end{refsection}
+
+
+\cvsection{Enseignement}
+
+\begin{tabular}{llll}
+  \hline
+  \textbf{Cours}                          & \textbf{Niveau} & \textbf{Temps total} & \textbf{Période}     \\
+  \hline
+  Bases de la programmation (C++, Python) & Licence 1       & 81h                  & 2021-2022, 2024-2025 \\
+  DBWeb 1 : conception internet           & Licence 1       & 12h                  & 2021-2022            \\
+  Programmation orientée object (C++)     & Licence 1       & 60h                  & 2022-2024            \\
+  Applications mobile (Android, Kotlin)   & Licence 3       & 24h                  & 2022-2023            \\
+  Prototypage et interface utilisateur    & Master 1        & 33h                  & 2022-2024            \\
+  Application d'innovation                & Master 1        & 15h                  & 2023-2024            \\
+  Algorithmique avancée                   & Licence 2       & 60h                  & 2024-2025            \\
+  Algorithmique avancée et graphes        & Licence 2       & 18h                  & 2024-2025            \\
+  Fondements de l'informatique            & Licence 1       & 21h                  & 2024-2025            \\
+  \hline
+  Total                                   &                 & 324h                 & 2021-2025
+                                                                                         
+\end{tabular}
+
+
+\cvsection{Logiciels libres}
+
+\begin{cventries}
+
+  \cventry
+  {\href{https://github.com/CompNet/Renard}{\textbf{GitHub}}}
+  {Renard (Relationship Extraction from NARrative Documents)}
+  {}
+  {2021-2024}
+  {
+    \begin{cvitems}
+      \item Un pipeline modulaire d'extraction de réseaux de personnages.
+    \end{cvitems}
+  }
+
+  \cventry
+  {\href{https://github.com/CompNet/Tibert}{\textbf{GitHub}}}
+  {Tibert}
+  {}
+  {2021-2024}
+  {
+    \begin{cvitems}
+      \item Une librairie Python de résolution de coréférence simple à utiliser.
+    \end{cvitems}
+  }
+
+  \cventry
+  {\href{https://gitlab.com/sharpattack/blink}{\textbf{GitLab}}}
+  {Blink}
+  {}
+  {2021-2024}
+  {
+    \begin{cvitems}
+      \item Une librairie Python pour le RPLidar A2M8.
+    \end{cvitems}
+  }
+
+\end{cventries}
+
+
+\end{document}
